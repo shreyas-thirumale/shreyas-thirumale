@@ -1,6 +1,6 @@
 ## Shreyas Thirumale
-# CS + Business Analytics @ UMD
-# Summer 2026 - Machine Learning Engineer Intern @ U.S. Army Research Laboratory developing a Multi-Modal LLM for Airspace Defense 
+### CS + Business Analytics @ UMD
+### Summer 2026 - Machine Learning Engineer Intern @ U.S. Army Research Laboratory developing a Multi-Modal LLM for Airspace Defense 
 
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shreyas-thirumale&show_icons=true)
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=shreyas-thirumale&theme=github_dark)
