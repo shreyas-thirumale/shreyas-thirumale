@@ -5,5 +5,3 @@
 #### Winter 2026 - Software Engineer Intern @ Quantum Pulse Consulting
 #### * AI Scrum Master
 #### * Project Nudge
-
-![Profile Views](https://komarev.com/ghpvc/?username=l3mxny&color=blue&style=flat-square&label=PROFILE+VIEWS)
